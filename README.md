@@ -2,6 +2,13 @@
 
 A full-stack web application built for **Class 10, Class 12, and Undergraduate (UG)** students in India. It guides students in one continuous flow—from discovering interests and exploring careers, to identifying skill gaps with embedded YouTube & free learning resources, comparing Indian education pathways, and applying to jobs and internships (including direct next-step links to the Government of India's National Career Service portal).
 
+## Live Deployment (Vercel)
+
+- **Deployed URL:** https://career-guidance-portal-cqiz1640r-sk-sameer-s-projects.vercel.app/
+- **GitHub Repository:** https://github.com/sksameerbasha11-droid/career-guidance-portal
+- **Demo Student:** `student@portal.com` / `Student@123`
+- **Demo Admin:** `admin@portal.com` / `Admin@123`
+
 ---
 
 ## Architecture Overview (Frontend • Backend • Database)
