@@ -4,7 +4,7 @@
   "description": "Career Guidance and Information Portal for Class 10, Class 12, and Undergraduate students in India",
   "private": true,
   "scripts": {
-    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "install:all": "npm install --include=dev && cd backend && npm install --include=dev && cd ../frontend && npm install --include=dev",
     "dev": "concurrently -n \"API,WEB\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
     "start": "npm --prefix backend start",
     "build": "cd frontend && npm run build",
