@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Builds & logs
+frontend/dist/
+*.log
+npm-debug.log*
+
+# Local MongoDB data (if created inside project)
+data/
+.mongodb-data/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
