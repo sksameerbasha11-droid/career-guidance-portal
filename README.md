@@ -139,19 +139,16 @@ NODE_ENV=production npm start
 
 ---
 
-## Deploying to Vercel (with GitHub & MongoDB Atlas)
+## Deploying to Vercel (100% Free — No External Database Required)
 
-1. **Create a free MongoDB Atlas database** at [mongodb.com/atlas](https://www.mongodb.com/atlas), allow network access (`0.0.0.0/0` for Vercel serverless functions), and copy your `MONGODB_URI` connection string.
-2. **Seed your MongoDB Atlas database once** from your computer:
-   ```bash
-   MONGODB_URI="mongodb+srv://<user>:<password>@<cluster>.mongodb.net/career_portal" npm run seed
-   ```
-3. **Import your GitHub repository into Vercel** ([vercel.com/new](https://vercel.com/new)) — Vercel automatically detects `vercel.json`.
-4. **Set Environment Variables in Vercel Project Settings:**
-   - `MONGODB_URI` = your MongoDB Atlas URI
-   - `JWT_SECRET` = a long random secret string
+This project includes `vercel.json`, `api/index.js`, and a built-in seeded serverless fallback (`backend/src/database/memoryApp.js`) so you can deploy directly on **Vercel's free Hobby plan** with zero database setup:
+
+1. **Import your GitHub repository into Vercel** ([vercel.com/new](https://vercel.com/new)) — leave Root Directory as `./` (Vercel auto-detects `vercel.json`).
+2. **Optional Environment Variables** in Vercel Project Settings:
+   - `JWT_SECRET` = any random secret string
    - `NODE_ENV` = `production`
-5. Click **Deploy**.
+   - *(Optional)* `MONGODB_URI` = only needed later if you want permanent cloud persistence in MongoDB Atlas. When `MONGODB_URI` is omitted, the app automatically runs in built-in seeded mode with all 16 careers, 49 skills, 34 pathways, 36 opportunities, 32 YouTube/learning resources, quiz scoring, and demo Student/Admin accounts.
+3. Click **Deploy**.
 
 ---
 
